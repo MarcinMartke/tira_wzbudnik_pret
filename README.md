@@ -1,0 +1,1 @@
+# tira_wzbudnik_pret
